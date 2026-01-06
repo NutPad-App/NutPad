@@ -11,21 +11,119 @@
       padding: 0 1rem;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.6;
+      color: #333;
     }
-    h1, h2, h3 { font-weight: 600; }
+    h1, h2, h3 { font-weight: 600; color: #000; }
     h1 { margin-bottom: 0.5rem; }
-    .muted { color: #666; font-size: 0.9rem; }
+    h2 { margin-top: 2rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem; }
+    .muted { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+    ul { padding-left: 1.5rem; }
+    li { margin-bottom: 0.5rem; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <h1>NutPad – Privacy Policy</h1>
-  <p class="muted">Last updated: 6 January 2026</p>
+  <h1>PRIVACY POLICY – NUTPAD</h1>
+  <p class="muted">
+    <strong>Effective Date:</strong> 6 January 2026<br>
+    <strong>Last Updated:</strong> 6 January 2026
+  </p>
 
-  <h2>Overview</h2>
-  <p>NutPad is an offline-first encrypted notes and file vault. We do not run user
-     accounts or cloud storage. Your vault contents stay on your device, encrypted.</p>
+  <p>This Privacy Policy describes how NutPad ("the App") handles information when you use the App. Our goal is to minimize data collection and keep user content exclusively on your device.</p>
 
-  <!-- Paste the rest of your real policy text here -->
+  <h2>1) SUMMARY</h2>
+  <p>NutPad does not require account creation and does not collect your name, email address, or other personal identifiers. To protect your data, NutPad requires you to create a local password for encryption. This password is processed entirely on your device and is never transmitted to or stored on our servers.</p>
+  <p>The content you store in NutPad (notes and files) is stored locally on your device and encrypted on the device itself.</p>
+  <p>NutPad does not collect telemetry or usage analytics on our servers or with third-party analytics services.</p>
+  <p><strong>NutPad does not send device identifiers from the app to our servers.</strong> We do not send Android ID, Advertising ID, hardware identifiers, or any stable per-install IDs to our servers.</p>
+  <p>NutPad may make limited network connections solely for:</p>
+  <ul>
+    <li>(a) Premium subscription verification managed by Google Play; and/or</li>
+    <li>(b) secure time checks (for example, for time-based security features).</li>
+  </ul>
+  <p>These connections do not include sending the content of your notes or files.</p>
+
+  <h2>2) INFORMATION NUTPAD DOES NOT COLLECT</h2>
+  <p>NutPad does not intentionally collect:</p>
+  <ul>
+    <li>User name, surname, address, phone number, or email.</li>
+    <li>Content data: note text, files, images, audio, or video stored within the App.</li>
+    <li>Advertising identifiers or device IDs of any kind.</li>
+    <li>Usage or analytics data (for example, events, heatmaps, taps, or navigation).</li>
+  </ul>
+
+  <h2>3) USER CONTENT AND LOCAL ENCRYPTION</h2>
+  <p>The content you create or import into NutPad is stored locally on your device. NutPad uses on-device encryption to protect that content.</p>
+  <p><strong>Important:</strong> If you forget your password, we cannot help you recover access to your encrypted content, as NutPad does not store passwords or decryption keys.</p>
+
+  <h2>4) PURCHASE DATA & BILLING</h2>
+  <p>NutPad uses Google Play Billing to unlock optional premium features.</p>
+  <ul>
+    <li><strong>When you make a purchase, Google Play processes the payment.</strong> NutPad does <strong>not</strong> see your card number, bank details, name, or email from the purchase.</li>
+    <li><strong>On your device,</strong> NutPad receives a purchase token from Google Play and sends it to our verification service over HTTPS to confirm that your purchase is valid.</li>
+    <li><strong>Our verification service is stateless:</strong> it does not use any database or long-term storage.
+      <ul>
+        <li>Purchase tokens and related billing data are used <strong>only in memory for the duration of a single request</strong> and then discarded.</li>
+        <li>We do <strong>not</strong> store purchase tokens, Google account information, or device identifiers on our servers.</li>
+      </ul>
+    </li>
+    <li><strong>For reliability and abuse prevention,</strong> we may keep minimal technical logs (timestamp, product ID, success/failure). These logs never contain purchase tokens, account details, or device IDs and cannot be used to identify you.</li>
+  </ul>
+  <p><strong>Because we do not store purchase tokens, account details, or device identifiers, we generally have no personal data to delete on your behalf.</strong> If you uninstall NutPad or wipe your vaults in the app, your encrypted data remains only on your device and is removed when you do so.</p>
+
+  <h2>5) SECURE TIME CHECKS</h2>
+  <p>For certain time-based security features (for example, timed locks), NutPad may query a network time source.</p>
+  <ul>
+    <li><strong>Purpose:</strong> Reduce the impact of manual changes to the device clock on time-based features.</li>
+    <li><strong>Data sent:</strong> Standard technical time requests. No content from your notes or files is sent.</li>
+  </ul>
+
+  <h2>6) DEVICE PERMISSIONS</h2>
+  <p>NutPad may request operating system permissions only for user-requested features, for example:</p>
+  <ul>
+    <li><strong>Storage/files:</strong> to import or export files.</li>
+    <li><strong>Camera and microphone:</strong> if the user chooses to capture photo, video, or audio from within the App.</li>
+  </ul>
+  <p>NutPad does not use permissions to collect usage data or to send content to servers.</p>
+
+  <h2>7) DATA SHARING WITH THIRD PARTIES</h2>
+  <p>NutPad does not sell personal data. NutPad does not share the content of your notes or files with third parties.</p>
+  <p><strong>Third-party services used:</strong></p>
+  <ul>
+    <li><strong>Google Play</strong> (billing and subscription management): If you purchase Premium, your transaction and subscription are governed by Google's policies and Google Play systems.</li>
+    <li><strong>Verification and time services:</strong> Used to support purchases and time-based features.</li>
+  </ul>
+  <p>We do not share the content of your notes or files with these services.</p>
+
+  <h2>8) DATA RETENTION</h2>
+  <ul>
+    <li><strong>User content:</strong> Remains on your device until you delete it or uninstall the App.</li>
+    <li><strong>Server-side:</strong> NutPad does not maintain any cloud database containing your content, purchase tokens, or device information. Our verification service is stateless.</li>
+    <li><strong>Support requests:</strong> If you contact us for support, we will retain the message and information you provide (for example, your email and the content of your request) only for as long as necessary to respond and provide support.</li>
+  </ul>
+
+  <h2>9) SECURITY</h2>
+  <p>We apply reasonable technical and organizational measures to protect the App and the encrypted content on the device. However, no security measure is absolute. We recommend using a strong password and keeping your operating system up to date.</p>
+  <p>Our billing verification uses:</p>
+  <ul>
+    <li>HTTPS encryption for all network communication.</li>
+    <li>Server-signed tokens that cannot be forged.</li>
+    <li>No persistent storage of sensitive data.</li>
+  </ul>
+
+  <h2>10) CHILDREN'S PRIVACY</h2>
+  <p>NutPad is not directed to children under the age of 13. We do not intentionally collect personal data from children. If you believe a child has provided us with personal data through support or other channels, please contact us so we can delete it.</p>
+
+  <h2>11) CHANGES TO THIS POLICY</h2>
+  <p>We may update this Privacy Policy. We will publish the updated version at <a href="https://nutpad-app.github.io/NutPad/privacy.html">nutpad-app.github.io/NutPad/privacy.html</a> and indicate the "Last updated" date.</p>
+
+  <h2>12) CONTACT</h2>
+  <p>If you have questions about this Privacy Policy, you may contact us at:</p>
+  <ul>
+    <li><strong>Email:</strong> <a href="mailto:narenstd.dev@gmail.com">narenstd.dev@gmail.com</a></li>
+    <li><strong>Website:</strong> <a href="https://nutpad-app.github.io/NutPad">nutpad-app.github.io/NutPad</a></li>
+  </ul>
 
 </body>
 </html>
